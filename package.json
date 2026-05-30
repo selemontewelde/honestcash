@@ -9,7 +9,7 @@
     "angularjs": "0.0.1",
     "async": "^2.6.1",
     "aws-sdk": "^2.1.35",
-    "axios": "^0.18.0",
+    "axios": "^0.32.0",
     "bchaddrjs": "^0.2.2",
     "bitcoincashjs": "^0.1.14",
     "blueimp-canvas-to-blob": "^3.14.0",
