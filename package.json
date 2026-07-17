@@ -4,7 +4,7 @@
   "description": "Front-end for https://honest.cash",
   "main": "app-honestcash.js",
   "dependencies": {
-    "angular": "^1.6.1",
+    "angular": "^1.8.3",
     "angular-ui-router": "^0.3.2",
     "angularjs": "0.0.1",
     "async": "^2.6.1",
