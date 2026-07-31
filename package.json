@@ -61,7 +61,7 @@
     "randomstring": "^1.1.3",
     "reading-time": "^1.0.2",
     "request": "^2.74.0",
-    "sanitize-html": "^1.7.0",
+    "sanitize-html": "^2.17.5",
     "simple-bitcoin-wallet": "0.0.4-alpha.3",
     "sweetalert2": "^7.32.2",
     "toastr": "^2.1.4",
